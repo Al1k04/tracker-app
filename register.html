@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script
+      src="https://kit.fontawesome.com/4458536899.js"
+      crossorigin="anonymous"
+    ></script>
+    <script type="module" src="js/register.js" defer></script>
+
+    <title>Login</title>
+  </head>
+  <body>
+    <div class="container">
+      <form>
+        <div class="form-left-side">
+          <img src="img/trecker.png" class="trecker-img" alt="" />
+        </div>
+
+        <div class="form-right-side">
+          <h1>Create Account</h1>
+          <div class="input-group">
+            <label>Username</label>
+            <input
+              type="text"
+              placeholder="Enter your name"
+              id="contact-me"
+              onkeyup="validateName()"
+            />
+            <span id="name-error"></span>
+          </div>
+          <div class="input-group">
+            <label>Email</label>
+            <input
+              type="email"
+              placeholder="Enter email"
+              id="contact-email"
+              onkeyup="validateEmail()"
+            />
+            <span id="email-error"></span>
+          </div>
+          <div class="input-group">
+            <label>Password</label>
+            <input
+              type="password"
+              placeholder="Enter password"
+              id="contact-password"
+              onkeyup="validatePassword()"
+            />
+            <span id="password-error"></span>
+          </div>
+          <div class="input-group">
+            <label>Phone number</label>
+            <input
+              type="tel"
+              placeholder="123 456 7890"
+              id="contact-phone"
+              onkeyup="validatePhone()"
+            />
+            <span id="phone-error"></span>
+          </div>
+
+          <button id="submit" onclick="return validateForm()">Submit</button>
+          <span id="submit-error"></span>
+
+          <div class="go-to-login">
+            <h2>Do you already have an account?</h2>
+            <a href="login.html">Go To Login</a>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>

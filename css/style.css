@@ -1,0 +1,207 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #141a34;
+}
+form {
+  display: flex;
+  gap: 30px;
+  max-width: 900px;
+  height: auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+  /* padding: 5px; */
+}
+
+.form-left-side {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.trecker-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.form-right-side {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+form h1 {
+  font-size: 1.5rem;
+  color: rgb(67, 66, 66);
+  font-weight: 500;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.input-group {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+  position: relative;
+}
+
+.input-group label {
+  flex-basis: 38%;
+}
+
+.input-group input {
+  flex-basis: 58%;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  padding: 10px 0;
+  border-bottom: 1px solid #999;
+  color: #333;
+  font-size: 16px;
+}
+::placeholder {
+  font-size: 14px;
+}
+
+button {
+  display: block;
+  margin: 0 auto;
+  margin-top: 30px;
+  width: 50%;
+  padding: 12px 17px;
+  border: 1px solid #4f4f4f;
+  border-radius: 4px;
+  transition: all 0.2s ease-in;
+  position: relative;
+  overflow: hidden;
+  font-size: 1rem;
+  cursor: pointer;
+  color: black;
+  z-index: 1;
+}
+
+#submit-error {
+  text-align: center;
+  color: red;
+}
+
+.input-group span {
+  position: static; /* вместо absolute */
+  font-size: 0.8rem;
+  color: red;
+  margin-top: 4px; /* небольшой отступ от input */
+  display: block;
+  /* width: 30%; */
+}
+
+.input-group span i {
+  color: seagreen;
+  font-size: 1rem;
+}
+
+button:before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) scaleY(1) scaleX(1.25);
+  top: 100%;
+  width: 140%;
+  height: 180%;
+  background-color: rgba(0, 0, 0, 0.05);
+  border-radius: 50%;
+  display: block;
+  transition: all 0.5s 0.1s cubic-bezier(0.55, 0, 0.1, 1);
+  z-index: -1;
+}
+
+button:after {
+  content: "";
+  position: absolute;
+  left: 55%;
+  transform: translateX(-50%) scaleY(1) scaleX(1.45);
+  top: 180%;
+  width: 160%;
+  height: 190%;
+  background-color: #39bda7;
+  border-radius: 50%;
+  display: block;
+  transition: all 0.5s 0.1s cubic-bezier(0.55, 0, 0.1, 1);
+  z-index: -1;
+}
+
+button:hover {
+  color: #ffffff;
+  border: 1px solid #39bda7;
+}
+
+button:hover:before {
+  top: -35%;
+  background-color: #39bda7;
+  transform: translateX(-50%) scaleY(1.3) scaleX(0.8);
+}
+
+button:hover:after {
+  top: -45%;
+  background-color: #39bda7;
+  transform: translateX(-50%) scaleY(1.3) scaleX(0.8);
+}
+
+.create-account h2,
+.go-to-login h2 {
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.create-account,
+.go-to-login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+@media (max-width: 900px) {
+  form {
+    max-width: 700px;
+    padding-bottom: 20px;
+  }
+  .go-to-login a,
+  .go-to-login h2 {
+    font-size: 0.8rem;
+    width: auto;
+  }
+}
+
+@media (max-width: 660px) {
+  form {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    padding: 20px;
+  }
+  .go-to-login {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .trecker-img {
+    width: 50%;
+  }
+}
